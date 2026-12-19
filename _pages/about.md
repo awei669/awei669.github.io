@@ -23,6 +23,7 @@ font generation and handwritten text synthesis.
 <!-- News -->
 <h1 style="font-size: 25px; font-family: Arial, sans-serif;">Recent News</h1>
 <ul style="list-style-type: square; font-size: 15px">
+  <li>[12'2026] <b>InkFlow</b> and <b>DiffMath</b> have been accepted to <a href="https://iclr.cc/">ICLR 2027</a>.</li>
   <li>[10'2026] <b>InkFormer</b> is accepted by <a href="https://jmlr.org/tmlr/">TMLR 2026</a>.</li>
   <li>[8'2026] <b>Ancient-Bench</b> and <b>Scroll-Net</b> have been accepted to <a href="https://2026.emnlp.org/calls/main_conference_papers/">EMNLP 2026</a>.</li>
   <li>[3'2026] <b>HQ-Font</b> is accepted by <a href="https://icdar2026.org/index.php/accepted-papers/">IJDAR&ICDAR 2026</a>.</li>
@@ -39,6 +40,28 @@ font generation and handwritten text synthesis.
  <span style="font-size:14px;">(<sup>*</sup> <b>Equal Contribution</b>, <sup>†</sup> <b>Corresponding Author</b>)</span>
 </h1>
 
+<!-- ICLR2027 -->
+<div style="background-color:#f9f9f9; padding:10px 15px; border-radius:8px; font-size:15px; line-height:1.6; margin-bottom:12px;">
+  <b style="font-size:16px; color:#003366;">
+    InkFlow: Beyond Style Transfer via Writing Flow Learning for Online Handwriting Generation.
+  </b><br>
+   <b>Wei Pan</b>, Xuhan Zheng, Hiuyi Cheng, Dezhi Peng, Minghui Liao, Lianwen Jin<sup>†</sup> <br>
+   International Conference on Learning Representations <b>(ICLR)</b>, 2027. <br>
+  <a href="https://openreview.net/forum?id=hlKYMUOmCI" style="color:#007acc;">Paper</a> &nbsp;|&nbsp;
+  <a href="https://github.com/awei669/InkFlow" style="color:#228b22;">Code</a>
+</div>
+
+<!-- ICLR2027 -->
+<div style="background-color:#f9f9f9; padding:10px 15px; border-radius:8px; font-size:15px; line-height:1.6; margin-bottom:12px;">
+  <b style="font-size:16px; color:#003366;">
+    DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation.
+  </b><br>
+   <b>Wei Pan</b>, Xuhan Zheng, Huiguo He, Yilin Shi, Hiuyi Cheng, Dezhi Peng, Minghui Liao, Lianwen Jin<sup>†</sup> <br>
+   International Conference on Learning Representations <b>(ICLR)</b>, 2027. <br>
+  <a href="https://arxiv.org/abs/2606.19939" style="color:#007acc;">Paper</a> &nbsp;|&nbsp;
+  <a href="https://github.com/awei669/DiffMath" style="color:#228b22;">Code</a>
+</div>
+
 <!-- TMLR2026 -->
 <div style="background-color:#f9f9f9; padding:10px 15px; border-radius:8px; font-size:15px; line-height:1.6; margin-bottom:12px;">
   <b style="font-size:16px; color:#003366;">
@@ -48,17 +71,6 @@ font generation and handwritten text synthesis.
    Transactions on Machine Learning Research <b>(TMLR)</b>, 2026. <br>
   <a href="https://openreview.net/forum?id=Nbhw2Y5Nmh&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DTMLR%2FAuthors%23your-submissions)" style="color:#007acc;">Paper</a>  &nbsp;|&nbsp;
   <a href="https://github.com/awei669/InkFormer" style="color:#228b22;">Code</a>
-</div>
-
-<!-- arXiv2026 -->
-<div style="background-color:#f9f9f9; padding:10px 15px; border-radius:8px; font-size:15px; line-height:1.6; margin-bottom:12px;">
-  <b style="font-size:16px; color:#003366;">
-    DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation.
-  </b><br>
-   <b>Wei Pan</b>, Xuhan Zheng, Yilin Shi, Huiguo He, Hiuyi Cheng, Dezhi Peng, Minghui Liao, Lianwen Jin<sup>†</sup> <br>
-   <b>arXiv</b>, 2026. <br>
-  <a href="https://arxiv.org/abs/2606.19939" style="color:#007acc;">Paper</a> &nbsp;|&nbsp;
-  <a href="https://github.com/awei669/DiffMath" style="color:#228b22;">Code</a>
 </div>
 
 <!-- IJDAR2026 -->
